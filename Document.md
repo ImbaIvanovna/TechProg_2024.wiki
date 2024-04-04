@@ -3,7 +3,8 @@
 
 ## Диаграмма классов сервер
 ![image](https://github.com/ImbaIvanovna/TechProg_2024/assets/158279210/0159372b-a8c1-478e-b9a9-7311261b4a03)
-## Диаграмма классов клиент
+## Диаграмма класса
+![image](https://github.com/ImbaIvanovna/TechProg_2024/assets/158279210/d81b57fb-08c5-4323-b61a-0c4b647e7b54)
 
 
 [На главную страницу](https://github.com/ImbaIvanovna/TechProg_2024/wiki/Home)
